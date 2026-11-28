@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="agro_forest_green">#FF0D5219</color>
+    <color name="agro_dark_green">#FF1B5E20</color>
+    <color name="agro_leaf_green">#FF2E7D32</color>
+    <color name="agro_light_green">#FFF4FAF3</color>
+    <color name="agro_harvest_yellow">#FFFBC02D</color>
+    <color name="agro_charcoal">#FF1A211B</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AgroSathi",
+  "description": "Smart Farming Assistant for Ranware Agro Agency, Gaigaon, Akola — offline-first crop product catalog, enquiry builder, and WhatsApp supplier connect in English, Hindi, and Marathi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
